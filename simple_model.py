@@ -2,7 +2,6 @@ from tinygrad import nn
 from tinygrad.tensor import Tensor
 from tinygrad.nn.datasets import mnist
 from tinygrad.engine.jit import TinyJit
-import timeit
 
 class Model:
     def __init__(self):
